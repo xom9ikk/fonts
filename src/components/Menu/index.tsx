@@ -57,7 +57,7 @@ export const Menu: FC<IMenu> = ({ onClick, isOpen }) => {
           >
             <div className="logo__square logo__square--external" />
             <span className="logo__text">
-              ColorXoms
+              Colors
             </span>
           </a>
         </div>
